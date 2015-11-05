@@ -1,0 +1,52 @@
+#### `pm`(`model`, [`pagination`] )
+Extends a user defined model with additional methods
+
+&nbsp;&nbsp;**Parameters**
+
+* `model` [`bookshelf.js model`](http://bookshelfjs.org/#Model) - A user defined model to add pagination methods to
+* [`pagination="paged"`] [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) &#124; [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - The name of a supported pagination or a custom pagination object
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
+
+#### `pm.paginate`( [`options`] )
+Performs all queries and returns the results in a paginated format
+
+&nbsp;&nbsp;**Parameters**
+
+* [`options`] [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - A hash of properties.
+  * [`request`] [`Express Request`](http://expressjs.com/api.html#req) - Request from express or eqivalent (i.e. [`restify`](http://restify.com/))
+  * [`withRelated`] [`String[]`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - Array of bookshelf relations to load
+  * [`require=false`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Rejects promise if true and no records returned
+  * [`transacting`] [`Transaction`](http://bookshelfjs.org/#Bookshelf-instance-transaction) - Transaction to use
+  * [`shallow=false`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Exclude relations
+  * [`omitPivot=false`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Exclude pivot values
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
+
+#### `pm.end`( [`options`] )
+Completes a pagination and returns a promise containing the paginated results
+
+&nbsp;&nbsp;**Parameters**
+
+* [`options`] [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - A hash of properties.
+  * [`returnModel=false`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Returns the bookshelf model instead of the results. Used for debugging.
+
+
+&nbsp;&nbsp;**Returns** [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - The paginated results
+
+---
+
+#### `pm.fields`( `fields` )
+Removes or keeps the specified fields. Supports using dot notation and !notation
+
+&nbsp;&nbsp;**Parameters**
+
+* `fields` [`String[]`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - Array of fields to keep or exclude if using ! notation
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
