@@ -53,7 +53,7 @@ Completes a pagination and returns a promise containing the paginated results
   * [`returnModel=false`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Returns the bookshelf model instead of the results. Used for debugging.
 
 
-&nbsp;&nbsp;**Returns** [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - The paginated results
+&nbsp;&nbsp;**Returns** [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) - A promise that resolves to the paginated results
 
 ---
 
