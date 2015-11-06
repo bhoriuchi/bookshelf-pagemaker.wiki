@@ -1,4 +1,4 @@
-`bookshelf-pagemaker` is itself a function take takes as input a `bookshelf.js` model and optional `pagination configuration` and returns an extended model complete with pagination methods. Each method can be chained along with standard `bookshelf.js` methods. `paginate` should be called instead of `fetch` in the method chain and `end` should be called after pagination to return a promise containing the paginated output.
+`bookshelf-pagemaker` is itself a function that takes as input a `bookshelf.js` model and optional `pagination configuration` and returns an extended model complete with pagination methods. Each method can be chained along with standard `bookshelf.js` methods. `paginate` should be called instead of `fetch` in the method chain and `end` should be called after pagination to return a promise containing the paginated output.
 
 ---
 
