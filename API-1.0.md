@@ -8,6 +8,9 @@
   * [`pm.order`( `order` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmorder-order-)
   * [`pm.search`( `search` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmsearch-search-)
 
+---
+<br>
+
 #### `pm`(`model`, [`pagination`] )
 Extends a user defined model with additional methods
 
@@ -115,3 +118,16 @@ Orders columns
 &nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
 
 ---
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
