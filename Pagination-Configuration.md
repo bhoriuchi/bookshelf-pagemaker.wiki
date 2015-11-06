@@ -2,7 +2,29 @@
 ---
 `bookshelf-pagemaker` allows you to completely customize your pagination output, pagination configurations are customizable.
 
+* [`Format`](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/Pagination-Configuration#format)
+* [`Usage`]()
+* [`Paged Example`]()
+* [`Datatables Example`](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/Pagination-Configuration#datatables-example)
 ---
+
+## Usage
+A custom pagination configuration can be passed as the second argument to the main `bookshelf-pagemaker` function. Alternately one of the supported paginations (`paged`, `offset`, or `datatables`) can be specified using the name as a string
+
+```js
+// define a custom pagination configuration
+var custom = {
+    ...
+};
+
+pm(MyModel, custom).forge()
+.paginate()
+.end()
+.then(function(page) {
+    // code to display the page
+});
+```
+
 ## Format
 
 * `usePages` [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - determines if pages or limit/offset will be used
@@ -99,6 +121,101 @@
     * `param` [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - Query string parameter for the transform
     * `transform` [`Function`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function) - Function that takes the input value as its inputs and returns a value to use as output
 
+---
+
+### Default Paged example
+
+```js
+{
+  usePages:true,
+  input:{
+    search:{
+      param:'search',
+      fields:{
+        value:'value',
+        regex:'regex'
+      }
+    },
+    order:{
+      param:'order',
+      defaultDirection:'asc',
+      fields:{
+        column:'column',
+        direction:'dir'
+      }
+    },
+    columns:{
+      param:'columns',
+      fields:{
+        data:'data',
+        name:'name',
+        searchable:'searchable',
+        orderable:'orderable'
+      }
+    }
+  },
+  fields:{
+    start:{
+      show:false,
+      displayName:'start',
+      param:'start',
+      defaultValue:0
+    },
+    length:{
+      show:true,
+      displayName:'limit',
+      param:'limit',
+      defaultValue:10,
+      maximum:50,
+      displayOrder:3
+    },
+    recordsTotal:{
+      show:false,
+      displayName:'recordsTotal'
+    },
+    recordsFiltered:{
+      show:false,
+      displayName:'recordsFiltered'
+    },
+    data:{
+      show:true,
+      displayName:'resources',
+      displayOrder:6
+    },
+    error:{
+      show:false,
+      displayName:'error'
+    },
+    pagesTotal:{
+      show:true,
+      displayName:'pagesTotal',
+      displayOrder:4
+    },
+    pagesFiltered:{
+      show:true,
+      displayName:'pagesFiltered',
+      displayOrder:5
+    },
+    currentPage:{
+      show:true,
+      displayName:'current',
+      param:'page',
+      defaultValue:1,
+      displayOrder:1
+    },
+    previous:{
+      show:true,
+      displayName:'previous',
+      displayOrder:0
+    },
+    next:{
+      show:true,
+      displayName:'next',
+      displayOrder:2
+    }
+  }
+}
+```
 ---
 
 ### Datatables example
