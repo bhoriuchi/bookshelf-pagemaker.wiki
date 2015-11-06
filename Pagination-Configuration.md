@@ -93,46 +93,41 @@
     rowId:{
       show:true,
       displayName:'DT_RowId',
-      get:function(model,
-      record)      {
-        if (model.idAttribute && record.hasOwnProperty(model.idAttribute))        {
-          return record          [
-            model.idAttribute
-          ]          ;
-        }        return null;
+      get:function(model, record) {
+        if (model.idAttribute && record.hasOwnProperty(model.idAttribute)) {
+          return record[model.idAttribute];
+        }
+        return null;
       }
     },
     rowClass:{
       show:true,
       displayName:'DT_RowClass',
-      get:function(model,
-      record)      {
-        if (typeof (model._rowClass) === 'function')        {
-          return model._rowClass(model,
-          record);
-        }        return null;
+      get:function(model, record) {
+        if (typeof (model._rowClass) === 'function') {
+          return model._rowClass(model, record);
+        }
+        return null;
       }
     },
     rowData:{
       show:true,
       displayName:'DT_RowData',
-      get:function(model,
-      record)      {
-        if (typeof (model._rowData) === 'function')        {
-          return model._rowData(model,
-          record);
-        }        return null;
+      get:function(model, record) {
+        if (typeof (model._rowData) === 'function') {
+          return model._rowData(model, record);
+        }
+        return null;
       }
     },
     rowAttr:{
       show:true,
       displayName:'DT_RowAttr',
-      get:function(model,
-      record)      {
-        if (typeof (model._rowAttr) === 'function')        {
-          return model._rowAttr(model,
-          record);
-        }        return null;
+      get:function(model, record) {
+        if (typeof (model._rowAttr) === 'function') {
+          return model._rowAttr(model, record);
+        }
+        return null;
       }
     }
   },
@@ -141,9 +136,8 @@
       displayName:'draw',
       displayOrder:0,
       param:'draw',
-      transform:function(value)      {
-        return !isNaN(value) ? parseInt(value,
-        10        ):1        ;
+      transform:function(value) {
+        return !isNaN(value) ? parseInt(value, 10) : 1;
       }
     }
   ],
