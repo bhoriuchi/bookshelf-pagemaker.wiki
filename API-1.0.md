@@ -1,3 +1,13 @@
+* [`pm`(`model`, [`pagination`] )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmmodel-pagination-)
+  * [`pm.paginate`( [`options`] )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmpaginate-options-)
+  * [`pm.end`( [`options`] )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmend-options-)
+  * [`pm.fields`( `fields` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmfields-fields-)
+  * [`pm.href`( `uri` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmhref-uri-)
+  * [`pm.limit`( `limit` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmlimit-limit-)
+  * [`pm.offset`( `offset` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmoffset-offset-)
+  * [`pm.order`( `order` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmorder-order-)
+  * [`pm.search`( `search` )](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/API-1.0#pmsearch-search-)
+
 #### `pm`(`model`, [`pagination`] )
 Extends a user defined model with additional methods
 
@@ -70,8 +80,6 @@ Sets maximum number of records per page
 * `limit` [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) - Number of records per page
 
 &nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
-
----
 
 ---
 
