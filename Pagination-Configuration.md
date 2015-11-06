@@ -99,9 +99,7 @@
     * `param` [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - Query string parameter for the transform
     * `transform` [`Function`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function) - Function that takes the input value as its inputs and returns a value to use as output
 
-
-
-
+---
 
 ### Datatables example
 
