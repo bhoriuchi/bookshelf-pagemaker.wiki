@@ -72,3 +72,38 @@ Sets maximum number of records per page
 &nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
 
 ---
+
+---
+
+#### `pm.offset`( `offset` )
+Sets the offset to start at
+
+&nbsp;&nbsp;**Parameters**
+
+* `offset` [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) - Offset to start at
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
+
+#### `pm.order`( `order` )
+Orders columns
+
+&nbsp;&nbsp;**Parameters**
+
+* `order` [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) &#124; [`Object[]`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - Order string or and array of order objects
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
+
+#### `pm.search`( `search` )
+Orders columns
+
+&nbsp;&nbsp;**Parameters**
+
+* `search` [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) &#124; [`Object[]`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - Search string or and array of Search objects
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
