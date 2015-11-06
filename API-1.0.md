@@ -50,3 +50,25 @@ Removes or keeps the specified fields. Supports using dot notation and !notation
 &nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
 
 ---
+
+#### `pm.href`( `uri` )
+Adds a base URI to the current, next, and previous pages
+
+&nbsp;&nbsp;**Parameters**
+
+* `uri` [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - Base URI to add
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
+
+#### `pm.limit`( `limit` )
+Sets maximum number of records per page
+
+&nbsp;&nbsp;**Parameters**
+
+* `limit` [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) - Number of records per page
+
+&nbsp;&nbsp;**Returns** [`bookshelf.js model`](http://bookshelfjs.org/#Model) - An extended model
+
+---
