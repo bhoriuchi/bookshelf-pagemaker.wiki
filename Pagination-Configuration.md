@@ -3,9 +3,10 @@
 `bookshelf-pagemaker` allows you to completely customize your pagination output, pagination configurations are customizable.
 
 * [`Format`](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/Pagination-Configuration#format)
-* [`Usage`]()
-* [`Paged Example`]()
+* [`Usage`](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/Pagination-Configuration#usage)
+* [`Paged Example`](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/Pagination-Configuration#default-paged-example)
 * [`Datatables Example`](https://github.com/bhoriuchi/bookshelf-pagemaker/wiki/Pagination-Configuration#datatables-example)
+
 ---
 
 ## Usage
