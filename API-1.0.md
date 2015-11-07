@@ -33,8 +33,8 @@ Performs all queries and returns the results in a paginated format
 &nbsp;&nbsp;**Parameters**
 
 * [`options`] [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - A hash of properties.
-  * [`request`] [`Express Request`](http://expressjs.com/api.html#req) - Request from express or eqivalent (i.e. [`restify`](http://restify.com/))
-  * [`useQuery`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Use request.query instead of request.params
+  * [`request`] [`Express Request`](http://expressjs.com/api.html#req) - Request from express or equivalent (i.e. [`restify`](http://restify.com/))
+  * [`useQuery`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Use `request.query` instead of `request.params`
   * [`withRelated`] [`String[]`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - Array of bookshelf relations to load
   * [`require=false`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Rejects promise if true and no records returned
   * [`transacting`] [`Transaction`](http://bookshelfjs.org/#Bookshelf-instance-transaction) - Transaction to use
