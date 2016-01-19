@@ -1,3 +1,8 @@
+* **1/19/2016**
+  * Made `request.query` the default field to search for query parameters since express uses this field by default
+  * Began deprecation of `useQuery` option since it is now the default
+  * Added the `queryField` option to allow for the query field to be dynamically specified regardless of the server framework being used.
+  * Published version **1.0.2**
 * **11/7/2015**
   * Fixed an issue with filtered page count
   * added transaction support
