@@ -34,7 +34,8 @@ Performs all queries and returns the results in a paginated format
 
 * [`options`] [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - A hash of properties.
   * [`request`] [`Express Request`](http://expressjs.com/api.html#req) - Request from express or equivalent (i.e. [`restify`](http://restify.com/))
-  * [`useQuery`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Use `request.query` instead of `request.params`
+  * **DEPRECATING** [`useQuery`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Use `request.query` instead of `request.params`. This option is being deprecated. By default pagemaker will use request.query. If you need to use a different request field use the `queryField` option
+  * [`queryField`] [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - field in the request object to use for query values. Can be in dot notation.
   * [`withRelated`] [`String[]`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - Array of bookshelf relations to load
   * [`require=false`] [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Rejects promise if true and no records returned
   * [`transacting`] [`Transaction`](http://bookshelfjs.org/#Bookshelf-instance-transaction) - Transaction to use
