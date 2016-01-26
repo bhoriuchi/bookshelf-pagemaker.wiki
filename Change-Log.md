@@ -1,3 +1,6 @@
+* **1/26/2016**
+  * removed &#x60; from queries for postgres compatibility
+  * published version **1.0.3** to npm
 * **1/19/2016**
   * Made `request.query` the default field to search for query parameters since express uses this field by default
   * Began deprecation of `useQuery` option since it is now the default
