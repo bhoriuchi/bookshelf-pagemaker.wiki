@@ -1,3 +1,7 @@
+* **2/21/2016**
+  * added a check for the database type in order to identify the correct table/column escape
+  * added case insensitive like (ilike) to postgres search to match mysql like functionality
+  * published **1.0.4** to npm
 * **1/26/2016**
   * removed &#x60; from queries for postgres compatibility
   * published version **1.0.3** to npm
