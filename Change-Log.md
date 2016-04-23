@@ -1,3 +1,7 @@
+* **4/22/2016**
+  * updated dependencies to latest
+  * added path option to paginate to override the displayed resource path
+  * published **1.0.5** to npm
 * **2/21/2016**
   * added a check for the database type in order to identify the correct table/column escape
   * added case insensitive `like` (`ilike`) to `postgres` search to match `mysql` `like` functionality
