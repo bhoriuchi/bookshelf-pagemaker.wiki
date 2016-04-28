@@ -1,3 +1,6 @@
+* **4/28/2016**
+  * handling case where either an options or request object was not specified to paginate. Previously this would not return any relations or page calculations. Resolved by defaulting to an empty hash.
+  * published **1.0.6** to npm
 * **4/22/2016**
   * updated dependencies to latest
   * added path option to paginate to override the displayed resource path
